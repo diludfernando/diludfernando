@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="245" viewBox="0 0 850 245" role="img" aria-labelledby="title desc">
+  <title id="title">Developer terminal — Dilud Fernando</title>
+  <desc id="desc">Animated terminal with a blinking cursor and rotating phrases: engineer who ships, builds, innovates, and keeps learning. Full-stack development, AI engineering, cloud and DevOps.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b2b"/><stop offset="0.55" stop-color="#0d1117"/><stop offset="1" stop-color="#0a1519"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#30465b"/><stop offset="1" stop-color="#205248"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
+      <feFlood flood-color="#39d353" flood-opacity=".28" result="tint"/>
+      <feComposite in="tint" in2="blur" operator="in" result="halo"/>
+      <feMerge><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip-0" clipPathUnits="userSpaceOnUse"><rect class="clip-0" x="282" y="84" width="115.2" height="48"/></clipPath>
+    <clipPath id="clip-1" clipPathUnits="userSpaceOnUse"><rect class="clip-1" x="282" y="84" width="134.4" height="48"/></clipPath>
+    <clipPath id="clip-2" clipPathUnits="userSpaceOnUse"><rect class="clip-2" x="282" y="84" width="192" height="48"/></clipPath>
+    <clipPath id="clip-3" clipPathUnits="userSpaceOnUse"><rect class="clip-3" x="282" y="84" width="288" height="48"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .blink { animation: blink .85s step-end infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes show { 0% { opacity: 1; } 25%, 100% { opacity: 0; } }
+
+    .phrase-0 { opacity: 1; animation: show 24s steps(1,end) 0s infinite; }
+    .clip-0 { animation: type-0 24s linear 0s infinite; }
+    .caret-0 { animation: move-0 24s linear 0s infinite; }
+    @keyframes type-0 {
+      0% { width: 0px; animation-timing-function: steps(6,end); }
+      8%, 18% { width: 115.2px; }
+      18.01% { width: 115.2px; animation-timing-function: steps(6,end); }
+      23%, 100% { width: 0px; }
+    }
+    @keyframes move-0 {
+      0% { transform: translateX(-115.2px); animation-timing-function: steps(6,end); }
+      8%, 18% { transform: translateX(0px); }
+      18.01% { transform: translateX(0px); animation-timing-function: steps(6,end); }
+      23%, 100% { transform: translateX(-115.2px); }
+    }
+    .phrase-1 { opacity: 0; animation: show 24s steps(1,end) 6s infinite; }
+    .clip-1 { animation: type-1 24s linear 6s infinite; }
+    .caret-1 { animation: move-1 24s linear 6s infinite; }
+    @keyframes type-1 {
+      0% { width: 0px; animation-timing-function: steps(7,end); }
+      8%, 18% { width: 134.4px; }
+      18.01% { width: 134.4px; animation-timing-function: steps(7,end); }
+      23%, 100% { width: 0px; }
+    }
+    @keyframes move-1 {
+      0% { transform: translateX(-134.4px); animation-timing-function: steps(7,end); }
+      8%, 18% { transform: translateX(0px); }
+      18.01% { transform: translateX(0px); animation-timing-function: steps(7,end); }
+      23%, 100% { transform: translateX(-134.4px); }
+    }
+    .phrase-2 { opacity: 0; animation: show 24s steps(1,end) 12s infinite; }
+    .clip-2 { animation: type-2 24s linear 12s infinite; }
+    .caret-2 { animation: move-2 24s linear 12s infinite; }
+    @keyframes type-2 {
+      0% { width: 0px; animation-timing-function: steps(10,end); }
+      8%, 18% { width: 192px; }
+      18.01% { width: 192px; animation-timing-function: steps(10,end); }
+      23%, 100% { width: 0px; }
+    }
+    @keyframes move-2 {
+      0% { transform: translateX(-192px); animation-timing-function: steps(10,end); }
+      8%, 18% { transform: translateX(0px); }
+      18.01% { transform: translateX(0px); animation-timing-function: steps(10,end); }
+      23%, 100% { transform: translateX(-192px); }
+    }
+    .phrase-3 { opacity: 0; animation: show 24s steps(1,end) 18s infinite; }
+    .clip-3 { animation: type-3 24s linear 18s infinite; }
+    .caret-3 { animation: move-3 24s linear 18s infinite; }
+    @keyframes type-3 {
+      0% { width: 0px; animation-timing-function: steps(15,end); }
+      8%, 18% { width: 288px; }
+      18.01% { width: 288px; animation-timing-function: steps(15,end); }
+      23%, 100% { width: 0px; }
+    }
+    @keyframes move-3 {
+      0% { transform: translateX(-288px); animation-timing-function: steps(15,end); }
+      8%, 18% { transform: translateX(0px); }
+      18.01% { transform: translateX(0px); animation-timing-function: steps(15,end); }
+      23%, 100% { transform: translateX(-288px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .phrase, .caret, .blink, .clip-0, .clip-1, .clip-2, .clip-3 { animation: none !important; }
+    }
+  </style>
+  <rect x="1" y="1" width="848" height="243" rx="14" fill="url(#background)" stroke="url(#border)" stroke-width="2"/>
+  <path d="M15 1 H835 Q849 1 849 15 V39 H1 V15 Q1 1 15 1" fill="#161f2c"/>
+  <path d="M1 39.5 H849" stroke="#283746"/>
+  <circle cx="23" cy="21" r="5.5" fill="#ff5f56"/><circle cx="42" cy="21" r="5.5" fill="#ffbd2e"/><circle cx="61" cy="21" r="5.5" fill="#27c93f"/>
+  <text x="425" y="25" text-anchor="middle" font-size="13" fill="#9caec2">diludfernando@dev:~</text>
+  <text x="30" y="72" font-size="15" fill="#7ee787">❯ <tspan fill="#a5d6ff">whoami</tspan></text>
+  <text x="30" y="121" font-size="32" font-weight="700" fill="#f0f6fc" textLength="230.4" lengthAdjust="spacingAndGlyphs">engineer who</text>
+  <g class="phrase phrase-0">
+    <g clip-path="url(#clip-0)"><text x="282" y="121" font-size="32" font-weight="700" fill="#7ee787" textLength="115.2" lengthAdjust="spacingAndGlyphs" filter="url(#glow)">ships.</text></g>
+    <g class="caret caret-0"><rect class="blink" x="402.2" y="94" width="13" height="31" rx="1" fill="#7ee787"/></g>
+  </g>
+  <g class="phrase phrase-1">
+    <g clip-path="url(#clip-1)"><text x="282" y="121" font-size="32" font-weight="700" fill="#7ee787" textLength="134.4" lengthAdjust="spacingAndGlyphs" filter="url(#glow)">builds.</text></g>
+    <g class="caret caret-1"><rect class="blink" x="421.4" y="94" width="13" height="31" rx="1" fill="#7ee787"/></g>
+  </g>
+  <g class="phrase phrase-2">
+    <g clip-path="url(#clip-2)"><text x="282" y="121" font-size="32" font-weight="700" fill="#7ee787" textLength="192" lengthAdjust="spacingAndGlyphs" filter="url(#glow)">innovates.</text></g>
+    <g class="caret caret-2"><rect class="blink" x="479" y="94" width="13" height="31" rx="1" fill="#7ee787"/></g>
+  </g>
+  <g class="phrase phrase-3">
+    <g clip-path="url(#clip-3)"><text x="282" y="121" font-size="32" font-weight="700" fill="#7ee787" textLength="288" lengthAdjust="spacingAndGlyphs" filter="url(#glow)">keeps learning.</text></g>
+    <g class="caret caret-3"><rect class="blink" x="575" y="94" width="13" height="31" rx="1" fill="#7ee787"/></g>
+  </g>
+  <text x="30" y="158" font-size="15" fill="#79c0ff">Full-Stack Development | AI Engineering | Cloud &amp; DevOps</text>
+  <text x="30" y="191" font-size="14" fill="#e3b341"><tspan fill="#7ee787">❯ </tspan>building real-world solutions, one commit at a time...</text>
+  <path d="M30 210 H820" stroke="#25343c" stroke-dasharray="2 5"/>
+  <text x="30" y="229" font-size="11" fill="#8b949e">~/dev</text>
+  <circle cx="724" cy="225" r="3.5" fill="#3fb950"/>
+  <text x="820" y="229" text-anchor="end" font-size="11" fill="#7ee787">SYSTEM ONLINE</text>
+</svg>
