@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineering Undergraduate at SLIIT | Aspiring Software Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1200&color=06B6D4&center=true&vCenter=true&width=650&lines=Full-Stack+Development;AI+and+Intelligent+Systems;Building+Practical+Software+Solutions;Learning%2C+Building%2C+Improving" alt="Animated introduction" />
+  <img src="./assets/developer-terminal.svg" alt="Animated developer terminal: engineer who ships, builds, innovates, and keeps learning." width="850" />
 </p>
 
 
