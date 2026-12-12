@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dilud Fernando</h1>
+<h1 align="center">Hi 👋, I'm Dilud Fernando</h1>
 
 <h3 align="center">Software Engineering Undergraduate at SLIIT | Aspiring Software Engineer</h3>
 
@@ -7,21 +7,25 @@
 </p>
 
 
-## <img src="./assets/terminal-about.svg" alt="About Me" width="850" />
+---
+
+## 👨‍💻 About Me
 
 I'm a **Software Engineering Undergraduate at the Sri Lanka Institute of Information Technology (SLIIT)** with an interest in developing practical, reliable, and scalable software applications.
 
 I enjoy working across the full stack, exploring artificial intelligence, and learning how modern software systems are designed, tested, and deployed.
 
-- Interested in **full-stack software development, backend engineering, and AI**
-- Exploring **multi-agent systems, RAG, and intelligent applications**
-- Developing skills in **software architecture, automated testing, and CI/CD**
-- Learning **cloud technologies, Docker, and DevOps practices**
-- Open to collaborating on meaningful software projects
+- 💻 Interested in **full-stack software development, backend engineering, and AI**
+- 🤖 Exploring **multi-agent systems, RAG, and intelligent applications**
+- 🔧 Developing skills in **software architecture, automated testing, and CI/CD**
+- ☁️ Learning **cloud technologies, Docker, and DevOps practices**
+- 🤝 Open to collaborating on meaningful software projects
 
-## <img src="./assets/terminal-projects.svg" alt="Featured Projects" width="850" />
+---
 
-### `01` · Skill Bridge Lanka
+## 🚀 Featured Projects
+
+### 🌐 Skill Bridge Lanka
 
 An educational and career-development platform prototype designed to help learners **assess technical skills, identify learning gaps, and explore future career pathways**.
 
@@ -34,21 +38,23 @@ An educational and career-development platform prototype designed to help learne
 [View Repository & Documentation](https://github.com/diludfernando/Skill-Bridge-Lanka-)
 
 
-## <img src="./assets/terminal-stack.svg" alt="Tech Stack" width="850" />
+---
 
-### `>` Programming Languages
+## 🛠️ Tech Stack
+
+### Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts,cs,dart,go,html,css&theme=dark" alt="Programming languages" />
 </p>
 
-### `>` Frontend Development
+### Frontend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,angular,flutter,html,css,js,ts&theme=dark" alt="Frontend technologies" />
 </p>
 
-### `>` Backend Development
+### Backend Development
 
 <p>
   <img src="https://skillicons.dev/icons?i=dotnet,java,python,nodejs,go&theme=dark" alt="Backend technologies" />
@@ -56,13 +62,13 @@ An educational and career-development platform prototype designed to help learne
 
 **Also exploring:** Spring Boot, RESTful API design, and AI agent development.
 
-### `>` Databases
+### Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&theme=dark" alt="Database technologies" />
 </p>
 
-### `>` Authentication & Security
+### Authentication & Security
 
 <p>
   <img src="https://cdn.simpleicons.org/clerk/6C47FF" alt="Clerk" width="45" height="45"/>
@@ -70,15 +76,17 @@ An educational and career-development platform prototype designed to help learne
 
 **Areas of interest:** Authentication, authorization, JWT, and application security.
 
-### `>` Developer Tools & Platforms
+### Developer Tools & Platforms
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,androidstudio,azure,postman&theme=dark" alt="Development tools" />
 </p>
 
-## <img src="./assets/terminal-engineering.svg" alt="Software Engineering Practices" width="850" />
+---
 
-| Engineering Area | Current Focus |
+## ⚙️ Software Engineering Practices
+
+| Area | Current Focus |
 |---|---|
 | Software Architecture | Modular design, clean code, API integration |
 | Testing | Unit testing, integration testing, automated test cases |
@@ -87,16 +95,20 @@ An educational and career-development platform prototype designed to help learne
 | AI Engineering | RAG, multi-agent workflows, prompt engineering |
 | Backend Engineering | REST APIs, databases, authentication |
 
-## <img src="./assets/terminal-stats.svg" alt="GitHub Statistics" width="850" />
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=diludfernando&show_icons=true&theme=github_dark&hide_border=false&bg_color=0d1117&title_color=79c0ff&text_color=c9d1d9&icon_color=7ee787&ring_color=7ee787&border_color=30465b" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diludfernando&layout=compact&theme=github_dark&hide_border=false&bg_color=0d1117&title_color=79c0ff&text_color=c9d1d9&icon_color=7ee787&ring_color=7ee787&border_color=30465b" alt="Most used repository languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=diludfernando&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diludfernando&layout=compact&theme=github_dark&hide_border=true" alt="Most used repository languages" />
 </p>
 
 *Language statistics describe the composition of public repositories, not proficiency. These cards are generated by a third-party service and may occasionally be unavailable.*
 
-## <img src="./assets/terminal-focus.svg" alt="Current Focus" width="850" />
+---
+
+## 🎯 Current Focus
 
 - Building modern full-stack applications
 - Developing intelligent applications using AI agents
@@ -105,12 +117,20 @@ An educational and career-development platform prototype designed to help learne
 - Strengthening backend architecture and API development
 - Learning cloud deployment and containerization
 
-## <img src="./assets/terminal-mindset.svg" alt="My Engineering Mindset" width="850" />
+---
+
+## 🌱 My Engineering Mindset
 
 > Build practical solutions. Write maintainable code. Test consistently. Keep learning.
 
 I believe software engineering is not just about writing code. It's about understanding problems, making thoughtful technical decisions, and delivering reliable solutions.
 
+---
+
 <p align="center">
-  <img src="./assets/terminal-footer.svg" alt="Thanks for visiting my GitHub profile! Always learning · Always building · Always improving" width="850" />
+  <b>Thanks for visiting my GitHub profile!</b>
+</p>
+
+<p align="center">
+  <sub>Always learning · Always building · Always improving</sub>
 </p>
