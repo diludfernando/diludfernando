@@ -45,19 +45,19 @@ An educational and career-development platform prototype designed to help learne
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts,cs,dart,html,css&theme=dark" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts,cs,dart,go,html,css&theme=dark" alt="Programming languages" />
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,flutter,html,css,js,ts&theme=dark" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=react,angular,flutter,html,css,js,ts&theme=dark" alt="Frontend technologies" />
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,java,python,nodejs&theme=dark" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=dotnet,java,python,nodejs,go&theme=dark" alt="Backend technologies" />
 </p>
 
 **Also exploring:** Spring Boot, RESTful API design, and AI agent development.
@@ -65,7 +65,7 @@ An educational and career-development platform prototype designed to help learne
 ### Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="Database technologies" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase&theme=dark" alt="Database technologies" />
 </p>
 
 ### Authentication & Security
